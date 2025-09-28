@@ -1,0 +1,22 @@
+# dependencies
+frontend/node_modules/
+fhevm-hardhat-template/node_modules/
+/node_modules/
+
+# build
+frontend/dist/
+fhevm-hardhat-template/artifacts/
+fhevm-hardhat-template/cache/
+fhevm-hardhat-template/deployments/localhost/
+
+# logs
+*.log
+
+# editor
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+

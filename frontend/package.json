@@ -1,0 +1,29 @@
+{
+  "name": "resume-fhevm-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run genabi && vite",
+    "prebuild": "npm run genabi",
+    "build": "vite build",
+    "preview": "vite preview",
+    "genabi": "node ./scripts/genabi.mjs"
+  },
+  "dependencies": {
+    "@fhevm/mock-utils": "0.1.0",
+    "@zama-fhe/relayer-sdk": "0.2.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ethers": "^6.13.4",
+    "idb": "^8.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.4.5",
+    "vite": "^5.4.8"
+  }
+}
+
+
